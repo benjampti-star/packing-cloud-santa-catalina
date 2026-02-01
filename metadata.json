@@ -1,0 +1,7 @@
+{
+  "name": "Fruit Log & AI Editor",
+  "description": "A comprehensive inventory management tool for pear and apple exports with integrated Gemini-powered image editing capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
